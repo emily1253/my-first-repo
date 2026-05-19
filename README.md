@@ -1,2 +1,2 @@
 # my-first-repo
-First
+echo "Hello Github">hello.txt
